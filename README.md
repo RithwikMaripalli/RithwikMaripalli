@@ -9,7 +9,7 @@ Hyderabad, Telangana, India · Building small but real projects with C, Python, 
 ###  Tech Stack
 
 - **Languages:** C, Embedded C, C++, Python
-- **Embedded:** Arduino, STM32 (simulator), sensor interfacing
+- **Embedded:** Arduino, STM32 (simulator), sensor interfacing, Edge devices
 - **ML / Data:** NumPy, pandas, scikit‑learn, basic LLMs
 - **Tools:** Git, Linux, VS Code
 
@@ -22,8 +22,3 @@ Hyderabad, Telangana, India · Building small but real projects with C, Python, 
 
 
 ---
-
-###  Current Focus
-
-- Clean lab‑style projects with good READMEs  
-- Depth > quantity
